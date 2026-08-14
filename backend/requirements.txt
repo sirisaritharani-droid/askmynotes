@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pypdf==5.0.1
+sentence-transformers
+numpy
+httpx
+scipy

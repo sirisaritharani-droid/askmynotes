@@ -1,0 +1,18 @@
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Python
+backend/__pycache__/
+backend/*.pyc
+
+# Environment variables / secrets
+.env
+backend/.env
+frontend/.env
+
+# Uploaded files
+backend/uploads/
+
+# macOS
+.DS_Store
